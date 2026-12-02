@@ -1,0 +1,1 @@
+{"bundle":"t001_print_ds","source_file":"printDS.sas","source_blob_sha":"4159119b872df6813f5cbc12f59e060bdd2a9c3f","source_commit":"26fa1243cb05314ef474652121fcc7df59f3e165","notes":"Builds one-row dataset a (x,y,z) and prints it; script byte-identical to upstream, no data needed."}
